@@ -210,3 +210,9 @@ Finally,
 $ apt-get update
 $ apt-get install python-nxswriter python-nxsconfigserver nxsconfigtool nxstools 
 ```
+and
+```
+$ apt-get install python-nxsrecselector nxselector
+```
+for component selector.
+
