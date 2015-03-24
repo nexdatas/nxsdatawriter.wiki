@@ -69,7 +69,7 @@ $ python setup.py install
 
 ### Introduction ###
 
-![https://github.com/jkotan/nexdatas/wiki/files/component_designer.png](http://wiki.nexdatas.googlecode.com/git/files/component_designer.png)
+![https://github.com/jkotan/nexdatas/wiki/files/component_designer.png](https://github.com/jkotan/nexdatas/wiki/files/component_designer.png)
 
 Component Designer is a GUI configuration tool dedicated to create components as well as datasources which constitute the XML configuration strings of Nexus Data Writer (NXS). The created XML elements can be saved in the extended Nexus XML format in Configuration Tango Server or in disk files.
 
