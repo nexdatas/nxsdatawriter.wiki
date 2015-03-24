@@ -2,7 +2,7 @@
 
 This repository contains
 
-  * [[Nexus Data Writer](.#nexus-data-writer) implemented as a Tango server
+  * [Nexus Data Writer](.#nexus-data-writer) implemented as a Tango server
   * [Configuration Tool](.#nxs-component-designer) written in PyQt , NXS Component Designer
   * [Configuration Server](.#nxs-configuration-server) implemented as a Tango server on a MySQL database
   * [Nexus Command-line tools](.#nexus-tools) provides fast access to Configuration Server and Data Writer from command-line interface
