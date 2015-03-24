@@ -136,9 +136,9 @@ $ python setup.py install
 ```
 
 ### Technical details ###
-  * [Details](http://code.google.com/p/nexdatas/wiki/configserver)
-    * [Introduction](http://code.google.com/p/nexdatas/wiki/configserver)
-    * [Client code](http://code.google.com/p/nexdatas/wiki/configserver#Client_code)
+  * [Details](https://github.com/jkotan/nexdatas/wiki/configserver)
+    * [Introduction](https://github.com/jkotan/nexdatas/wiki/configserver)
+    * [Client code](https://github.com/jkotan/nexdatas/wiki/configserver#client-code)
 
 ## Nexus Tools ##
 
