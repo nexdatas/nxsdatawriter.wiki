@@ -27,6 +27,7 @@ In order to describe various data sources [the NXDL standard](http://download.ne
   * `<attribute/>` -- datasource defines its value 
   * `<dim/>`  -- datasource defines its value  (from nxswriter v1.7.0)
   * `<link/>` -- datasource defines its target (from nxswriter v1.9.0)
+
 The other ones are nested inside `<datasource/>` tag.
 
 ## The `<strategy>` tag ##
