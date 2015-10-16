@@ -9,7 +9,7 @@ This page contains design concepts of the Nexus Data Server.
 
 # General overview - the importance of the client #
 
-![http://wiki.nexdatas.googlecode.com/git/files/system_layout.png](http://wiki.nexdatas.googlecode.com/git/files/system_layout.png)
+![https://github.com/jkotan/nexdatas/wiki/files/system_layout.png](https://github.com/jkotan/nexdatas/wiki/files/system_layout.png)
 
 All operations carried out on a beamline are orchestrated by the control client (CC), a software operated by the beamline-scientist and/or a user.
 Although the term client suggests that it is only a minor component aside from all the hardware control servers, databases, and whatever software is running on a beamline it is responsible for all the other components and tells them what to do at which point in time.
@@ -322,8 +322,8 @@ In order to build the XML configurations in the easy way the authors of the serv
 
 # Sequence diagrams #
 
-![http://wiki.nexdatas.googlecode.com/git/files/basic_server_client_communication.png](http://wiki.nexdatas.googlecode.com/git/files/basic_server_client_communication.png)
+![https://github.com/jkotan/nexdatas/wiki/files/basic_server_client_communication.png](https://github.com/jkotan/nexdatas/wiki/files/basic_server_client_communication.png)
 
-![http://wiki.nexdatas.googlecode.com/git/files/configuration.png](http://wiki.nexdatas.googlecode.com/git/files/configuration.png)
+![https://github.com/jkotan/nexdatas/wiki/files/configuration.png](https://github.com/jkotan/nexdatas/wiki/files/configuration.png)
 
-![http://wiki.nexdatas.googlecode.com/git/files/recording_data.png](http://wiki.nexdatas.googlecode.com/git/files/recording_data.png)
+![https://github.com/jkotan/nexdatas/wiki/files/recording_data.png](https://github.com/jkotan/nexdatas/wiki/files/recording_data.png)
