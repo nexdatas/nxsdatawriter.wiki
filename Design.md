@@ -23,11 +23,12 @@ However, with the appearance of complex data formats like Nexus the IO code beco
 # NXDL extensions for data sources #
 
 In order to describe various data sources [the NXDL standard](http://download.nexusformat.org/sphinx/nxdl.html) has been extended by XML tags listed below. Thus, `<strategy />` and `<datasource />` tags can be situated inside 
-  * `<field/>` -- datasource defines its value 
-  * `<attribute/>` -- datasource defines its value 
-  * `<dim/>`  -- datasource defines its value  (from nxswriter v1.7.0)
-  * `<link/>` -- datasource defines its target (from nxswriter v1.9.0)
+  * `<field />` 
+  * `<attribute />` 
+  * `<dim />`  (from nxswriter v1.7.0)
+  * `<link />` (from nxswriter v1.9.0)
 
+In the case of `<link />` the `<strategy />` and `<datasource />` tags define source of a link taget.
 The other ones are nested inside `<datasource/>` tag.
 
 ## The `<strategy>` tag ##
